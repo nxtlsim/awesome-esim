@@ -105,7 +105,6 @@ Model Context Protocol servers that let AI assistants query eSIM providers.
 - [myesimcompare](https://myesimcompare.com/) - Travel eSIM plan comparison by destination, in English, French, German and Japanese.
 - [Expavid](https://expavid.com/) - Travel eSIM plan comparison by destination, price, data, and validity, with a public per-country price index.
 
-
 ## Related lists
 
 - [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers)

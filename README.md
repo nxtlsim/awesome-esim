@@ -95,6 +95,7 @@ Model Context Protocol servers that let AI assistants query eSIM providers.
 - [Inbox eSIM MCP](https://inboxesim.com/.well-known/mcp.json) - Remote MCP server (hosted, no public source) for Inbox eSIM: find and compare plans by destination, check device compatibility and buy eSIMs.
 - [NXTL MCP](https://nxtlsim.com/mcp/) - Remote MCP server for NXTL eSIM. Sign in with OAuth; it is read-only by default and cannot charge your card. Eligible free and Premium accounts can connect. Endpoint: `https://nxtlsim.com/wp-json/nxtl-ai/v1/mcp`. [Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.nxtlsim%2Fnxtl-esim/versions/latest) · [nxtl-esim-mcp](https://github.com/nxtlsim/nxtl-esim-mcp) · [nxtl-mcp](https://github.com/nxtlsim/nxtl-mcp) · [Agent skill](https://github.com/nxtlsim/nxtl-esim-skill)
 - [Sim Compared MCP](https://simcompared.com/mcp) - Read-only remote MCP server (hosted, no public source) for Sim Compared: compare travel eSIM plans across providers, carrier roaming passes, phone eSIM support and pocket Wi-Fi rentals.
+- [goAFK MCP](https://goafk.io/docs/mcp) - Remote MCP server (Streamable HTTP, no authentication) for searching prepaid travel eSIM plans across 148 countries and returning checkout links. Endpoint: `https://goafk.io/mcp`.
 
 ## Comparison sites
 

@@ -84,6 +84,7 @@ eSIM lets a device download a mobile operator profile instead of using a plastic
 - [nxtl-balance-alerts](https://github.com/nxtlsim/nxtl-balance-alerts) - Telegram, Slack or email alerts before an NXTL Business eSIM balance runs low (Python script or GitHub Action).
 - [nxtl-webhook-starter](https://github.com/nxtlsim/nxtl-webhook-starter) - Webhook receiver that verifies HMAC signatures and forwards events to Slack (FastAPI or Cloudflare Worker).
 - [esim-iot-backup-guides](https://github.com/nxtlsim/esim-iot-backup-guides) - Router failover and laptop backup-data setups with a travel eSIM.
+- [esim-travel-tools](https://github.com/feivora/esim-travel-tools) - JavaScript library, browser extension and Telegram bot that check phone eSIM support and estimate trip data.
 
 ## MCP servers
 

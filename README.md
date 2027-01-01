@@ -95,6 +95,7 @@ Model Context Protocol servers that let AI assistants query eSIM providers.
 - [Inbox eSIM MCP](https://inboxesim.com/.well-known/mcp.json) - Remote MCP server (hosted, no public source) for Inbox eSIM: find and compare plans by destination, check device compatibility and buy eSIMs.
 - [NXTL MCP](https://nxtlsim.com/mcp/) - Remote MCP server for NXTL eSIM. Sign in with OAuth; it is read-only by default and cannot charge your card. Eligible free and Premium accounts can connect. Endpoint: `https://nxtlsim.com/wp-json/nxtl-ai/v1/mcp`. [Official MCP Registry](https://registry.modelcontextprotocol.io/v0.1/servers/io.github.nxtlsim%2Fnxtl-esim/versions/latest) · [nxtl-esim-mcp](https://github.com/nxtlsim/nxtl-esim-mcp) · [nxtl-mcp](https://github.com/nxtlsim/nxtl-mcp) · [Agent skill](https://github.com/nxtlsim/nxtl-esim-skill)
 - [Sim Compared MCP](https://simcompared.com/mcp) - Read-only remote MCP server (hosted, no public source) for Sim Compared: compare travel eSIM plans across providers, carrier roaming passes, phone eSIM support and pocket Wi-Fi rentals.
+- [NoIDeSim MCP](https://www.noidesim.com/api-docs-for-ai) - Remote MCP server (hosted, no API key) for NoIDeSim travel eSIMs in 180+ countries: search destinations, compare plans and create orders paid with crypto or Telegram Stars, no account or ID. Endpoint: `https://www.noidesim.com/mcp`.
 
 ## Comparison sites
 
@@ -112,6 +113,7 @@ Model Context Protocol servers that let AI assistants query eSIM providers.
 Telegram bots and other chat apps for getting and managing eSIMs. This section is open to every eSIM provider; entries are accepted on the same terms.
 
 - [NXTL eSIM bot](https://t.me/NXTLeSIMBot) - Official Telegram bot (@NXTLeSIMBot) for buying NXTL travel data eSIMs, topping up, checking usage and managing eSIMs. [Docs](https://github.com/nxtlsim/nxtl-telegram-bot).
+- [NoIDeSim bot](https://t.me/NolDeSim_bot) - Telegram bot and Mini App for buying travel eSIMs for 180+ countries without ID, paid with crypto or Telegram Stars.
 
 ## Related lists
 
